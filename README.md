@@ -1,3 +1,5 @@
+
+
 # Semantic-Digital-Analog-Converter
 
 It's the code repository of the paper "sDAC---Semantic Digital Analog Converter for Semantic Communications". It contains the sDAC module along with a simple implementation example mentioned in the paper. This repo is organized as the follows:
@@ -10,5 +12,4 @@ It's the code repository of the paper "sDAC---Semantic Digital Analog Converter 
 * network_adapter.py: A simple semantic image transmission framework which enabled by sDAC for performance validation
 * subnets: Network parts of the network_adapter
 * test_adapter.py: A simple script for performance validation
-* train_adapter.py: A script for training based on DDP. Two GPUs are utilized in this script. It's recommended to modify this script according to hardware and other demands.
-
+* train_adapter.py: A script for training based on DDP. Two GPUs are utilized in this script. Run with `torchrun --nproc_per_node=2 train_adapter.py`. It's recommended to modify this script according to hardware and other demands.
